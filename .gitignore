@@ -1,0 +1,17 @@
+# Terraform: downloaded plugins (recreated by running terraform init)
+.terraform/
+
+# Terraform: state files (can contain secrets and real resource details)
+*.tfstate
+*.tfstate.*
+
+# Terraform: variable files that often hold passwords or subscription IDs
+*.tfvars
+
+# Secrets and private keys
+.env
+*.pem
+*.key
+
+# macOS clutter
+.DS_Store
