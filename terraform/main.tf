@@ -1,8 +1,8 @@
-resource "azurerm_resource_group" "main" {
-  name     = "${var.project_name}-${var.environment}-rg"
-  location = var.location
-  tags     = var.tags
-}
+resource "azurerm_resource_group" "main" {               # Create the main Azure Resource Group container/folder
+  name     = "${var.project_name}-${var.environment}-rg" # Name the Resource Group using project and environment variables
+  location = var.location                                # Set the Azure region (e.g., uksouth) from variables.tf
+  tags     = var.tags                                    # Attach shared project and cost-tracking labels
+}                                                        # End of the Resource Group block
 
 resource "azurerm_virtual_network" "main" {                           # Create a Virtual Network called "main" in Terraform
   name                = "${var.project_name}-${var.environment}-vnet" # Name the VNet using your project and environment variables
