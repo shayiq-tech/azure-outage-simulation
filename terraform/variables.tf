@@ -1,7 +1,7 @@
 variable "location" {                                            # Define the Azure region input variable
   description = "Azure region where resources will be deployed." # Explain what this variable controls
   type        = string                                           # Require text value
-  default     = "uksouth"                                        # Default to UK South region
+  default     = "ukwest"                                         # Default to UK West region
 }                                                                # End of location variable
 
 variable "project_name" {                                                   # Define the project name prefix variable
@@ -26,11 +26,11 @@ variable "tags" {                                                     # Define s
   }                                                                   # End of default tags map
 }                                                                     # End of tags variable
 
-variable "vm_size" {                                                                                       # Define the Linux VM size variable
-  description = "Azure Linux virtual machine size (use a small burstable SKU for cost-conscious testing)." # Explain sizing choice
-  type        = string                                                                                     # Require text value
-  default     = "Standard_B1s"                                                                             # Small burstable VM size for low test cost
-}                                                                                                          # End of vm_size variable
+variable "vm_size" {                                                                      # Define the Linux VM size variable
+  description = "Azure Linux VM size (defaults to Standard_D2s_v6 general-purpose SKU for reliable UK West capacity under ephemeral runs)." # Explain sizing choice
+  type        = string                                                                    # Require text value
+  default     = "Standard_D2s_v6"                                                         # VM Size
+}                                                                                         # End of vm_size variable
 
 variable "admin_username" {                                              # Define the Linux admin login username
   description = "Administrative username for the Linux virtual machine." # Explain admin user setting
