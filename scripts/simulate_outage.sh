@@ -1,4 +1,3 @@
-cat << 'EOF' > scripts/simulate_outage.sh
 #!/usr/bin/env bash
 set -euo pipefail
 
@@ -73,5 +72,4 @@ echo " Final Power State : $(get_power_state)"                                  
 echo " Recovery Time (MTTR): ${MTTR}s"                                                    # Display recovery time in seconds
 echo " Total Outage Window : ${TOTAL_DURATION}s"                                          # Display total outage duration in seconds
 echo "=================================================="                                 # Print summary divider
-EOF
 
