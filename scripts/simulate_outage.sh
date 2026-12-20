@@ -63,7 +63,6 @@ az vm run-command invoke \
 
 RECOVERY_END=$(date +%s)                                                                  # Save the time when the OS responded cleanly
 MTTR=$((RECOVERY_END - RECOVERY_START))                                                   # Calculate how many seconds recovery took (Mean Time to 
-Recovery)
 TOTAL_DURATION=$((RECOVERY_END - OUTAGE_START))                                           # Calculate total time from outage start to full recovery
 
 echo "=================================================="                                 # Print summary divider
