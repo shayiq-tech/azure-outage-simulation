@@ -43,3 +43,8 @@ variable "ssh_public_key_path" {                                                
   type        = string                                                                        # Require file path text
   default     = "~/.ssh/id_ed25519.pub"                                                       # Default ed25519 public key location on your Mac
 }                                                                                             # End of ssh_public_key_path variable
+
+variable "alert_email" {                                                        # Define the recipient email variable for outage alerts
+  description = "Email address to receive automated outage alerts."             # Explain what this variable is for
+  type        = string                                                          # Require text value
+}                                                                               # End of alert_email variable
