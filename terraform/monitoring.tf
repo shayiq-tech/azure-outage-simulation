@@ -97,7 +97,7 @@ resource "azurerm_monitor_activity_log_alert" "vm_deallocate" { # Create alert r
   resource_group_name = azurerm_resource_group.main.name # Place alert rule inside main Resource Group
   location            = "global" # Activity Log Alerts must use global location in Azure
   scopes              = [azurerm_linux_virtual_machine.main.id] # Monitor only our target lab VM
-  description         = "Triggers when the target Linux VM is successfully deallocated." # Alert description
+  description         = "CRITICAL P1/P2 POWER OUTAGE: Target Linux VM deallocated. Immediate Action: Follow the 3 AM Blackout Runbook step-by-step at https://github.com/shayiq-tech/azure-outage-simulation/blob/main/RUNBOOK.md" # Alert description
   tags                = var.tags # Apply shared project tags
 
   criteria { # Define conditions that trigger the alert
