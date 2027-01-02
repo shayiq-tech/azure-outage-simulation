@@ -65,7 +65,7 @@ resource "azurerm_logic_app_action_custom" "write_incident_blob" { # Define cust
       body = "@triggerBody()" # Forward full incoming alert JSON payload
       authentication = { # Authenticate using Managed Identity
         type     = "ManagedServiceIdentity" # Use the Logic App's SystemAssigned identity
-        audience = "https://azure.com" # Target Azure Resource Manager / Storage audience
+        audience = "https://storage.azure.com/" # Target Azure Resource Manager / Storage audience
       } # End authentication map
     } # End inputs map
     runAfter = {} # Run immediately after trigger fires
